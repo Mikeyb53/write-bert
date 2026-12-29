@@ -1,0 +1,6 @@
+torch
+transformers>=4.48
+huggingface_hub>=0.30
+gradio>=5.0
+numpy
+ftfy

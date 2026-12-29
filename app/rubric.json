@@ -1,0 +1,36 @@
+{
+  "name": "Seventh-grade essay rubric (used with the teacher's permission)",
+  "grade_band": "7th grade",
+  "statuses": ["Met", "Partly met", "Missing"],
+  "essay_types": {
+    "Argumentative": [
+      {"section": "Introduction", "item": "A clear hook", "look_for": "an opening that grabs the reader's attention"},
+      {"section": "Introduction", "item": "Background information", "look_for": "context the reader needs to understand the issue"},
+      {"section": "Introduction", "item": "Thesis statement", "look_for": "a clear statement of the writer's position"},
+      {"section": "Body paragraphs", "item": "Clear topic sentence", "look_for": "each body paragraph opens with a sentence stating its main reason"},
+      {"section": "Body paragraphs", "item": "Evidence supporting the thesis", "look_for": "facts, examples, statistics or quotations that back up the reasons"},
+      {"section": "Body paragraphs", "item": "Concluding sentence", "look_for": "each body paragraph ends with a sentence that wraps up its point"},
+      {"section": "Counter argument", "item": "Acknowledges opposing arguments", "look_for": "fairly states what someone on the other side would say"},
+      {"section": "Counter argument", "item": "Presents a counter argument (rebuttal)", "look_for": "answers the opposing view and explains why the writer's position is stronger"},
+      {"section": "Conclusion", "item": "Restates the thesis", "look_for": "repeats the position in fresh words"},
+      {"section": "Conclusion", "item": "Summarizes the argument", "look_for": "briefly recaps the main reasons"},
+      {"section": "Conclusion", "item": "Provides a clincher", "look_for": "a memorable final thought, question or call to action"}
+    ],
+    "Informative": [
+      {"section": "Introduction", "item": "A clear hook", "look_for": "an opening that grabs the reader's attention"},
+      {"section": "Introduction", "item": "Background information", "look_for": "context the reader needs to understand the topic"},
+      {"section": "Introduction", "item": "Thesis statement", "look_for": "a clear statement of what the essay will explain"},
+      {"section": "Body paragraphs", "item": "Develops the topic", "look_for": "body paragraphs that each develop one part of the topic throughout the paper"},
+      {"section": "Body paragraphs", "item": "Relevant and sufficient facts", "look_for": "enough specific, accurate facts and information that relate to the topic"},
+      {"section": "Conclusion", "item": "Summarizes main points", "look_for": "a concluding paragraph that sums up the main points and information"}
+    ]
+  },
+  "score_labels": {
+    "1": "Very little mastery",
+    "2": "Little mastery",
+    "3": "Developing mastery",
+    "4": "Adequate mastery",
+    "5": "Reasonably consistent mastery",
+    "6": "Clear and consistent mastery"
+  }
+}
