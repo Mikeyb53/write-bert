@@ -38,7 +38,9 @@ On 1,560 held-out PERSUADE 2.0 essays:
 
 These numbers apply to the PERSUADE test essays only.
 
-**A private experiment: learning one teacher's grading.** Separately, the model was fine-tuned again on an anonymized set of actual student essays to learn an individual teacher's grading preferences. In 5-fold cross-validation on those 499 essays, it ranked essays better than a word-count baseline (rank correlation 0.50 vs 0.46) and missed by 5.7 percentage points on average, against 6.5 for guessing the class average. The set is small and the grades are tightly bunched, so this is a modest result. That model is not used in the demo, and no student essays or scores are in this repository. [The approaches compared](docs/modeling_approaches.png).
+**A private experiment: learning one teacher's grading.** Separately, the model was fine-tuned again on an anonymized set of actual student essays to learn an individual teacher's grading preferences. In 5-fold cross-validation on those 499 essays, it ranked essays better than a word-count baseline (rank correlation 0.50 vs 0.46) and missed by 5.7 percentage points on average, against 6.5 for guessing the class average. The set is small and the grades are tightly bunched, so this is a modest result. That model is not used in the demo, and no student essays or scores are in this repository.
+
+![The modeling approaches compared](docs/modeling_approaches.png)
 
 ## What's in this repository
 
